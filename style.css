@@ -97,3 +97,9 @@ footer{padding:30px 0;border-top:1px solid rgba(156,243,95,.1);color:#80947d;fon
 @keyframes waPulse{50%{box-shadow:0 0 0 10px rgba(37,211,102,.08),0 12px 35px rgba(0,0,0,.35)}}
 @media(max-width:980px){.links{display:none}.menu-btn{display:block}.hero-grid,.two-col,.prazo-wrap,.final-grid{grid-template-columns:1fr}.hero{padding-top:60px}.hero-shot{margin-top:25px}.features{grid-template-columns:1fr 1fr}.screens{grid-template-columns:1fr}.audience{grid-template-columns:repeat(2,1fr)}.trust{grid-template-columns:repeat(2,1fr)}.funnel{grid-template-columns:1fr}.funnel .card:after{display:none}.final-grid{text-align:center}.whats{justify-content:center}}
 @media(max-width:620px){.container{width:min(100% - 24px,1180px)}.nav-in{height:66px}.brand-text{display:none}.nav .btn-primary{display:none}h1{font-size:52px}.hero p{font-size:16px}.typebox{font-size:17px}.features{grid-template-columns:1fr}.span2{grid-column:auto}.audience,.trust{grid-template-columns:1fr}.final-box{padding:28px 20px}.hero-shot{padding-top:52px}.offline-badge{right:8px;top:6px;font-size:12px}.funnel{gap:10px}}
+
+/* BACURI-SCROLLBAR-V1 */
+@media screen {
+ html { overflow-y: scroll; }
+ @supports (scrollbar-gutter: stable) { html { overflow-y: auto; scrollbar-gutter: stable; } }
+}
