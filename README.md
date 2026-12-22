@@ -2,16 +2,13 @@
 
 [![Validação CI](https://github.com/domgaga79/pdv-offline/actions/workflows/web-check.yml/badge.svg)](https://github.com/domgaga79/pdv-offline/actions/workflows/web-check.yml)
 
+O Bacuri PDV Offline é uma solução de frente de caixa. Na galeria, acompanhe uma venda desde a seleção dos produtos até a emissão do comprovante não fiscal.
 
-Pagina oficial de divulgacao da solucao PDV Offline da Bacuri Digital.
-
-Site: https://pdv.bacuridigital.com
-
-Este repositorio contem a pagina web de divulgacao. O codigo-fonte da aplicacao desktop ainda sera incorporado.
+Este repositório contém a [página de apresentação](https://pdv.bacuridigital.com) e seus recursos visuais. O instalador e o código-fonte do aplicativo desktop ficam fora desta publicação.
 
 ## Galeria de demonstração
 
-As imagens abaixo são registros da interface do Bacuri PDV com dados demonstrativos.
+As duas telas usam dados fictícios.
 
 ### Frente de caixa
 
@@ -21,9 +18,7 @@ As imagens abaixo são registros da interface do Bacuri PDV com dados demonstrat
 
 ![Comprovante de venda demonstrativa com itens, pagamento e troco](assets/img/comprovante-venda.png)
 
-## Escopo do repositório
-
-A publicação contém a página de apresentação e seus recursos selecionados. Não é o instalador nem o código-fonte do programa de caixa desktop.
+## Outros sistemas
 
 [Catálogo de sistemas Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas)
 
